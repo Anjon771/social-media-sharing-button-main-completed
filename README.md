@@ -1,12 +1,20 @@
-# CSS Button Hover Effects
-## [Watch it on youtube](https://youtu.be/2GX8E9ydaRM)
-### CSS Button Hover Effects
+# Eight Slices
 
-- CSS Button Hover Effects | HTML CSS
-- Share button with social media icons.
-- Contains animation when hovering over the button.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+a cake shop website where one cake is shared until a single slice is left It works on phones and computers.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on CSS Button Hover Effects The page, styles and scripts were rewritten; the images come from the original.
